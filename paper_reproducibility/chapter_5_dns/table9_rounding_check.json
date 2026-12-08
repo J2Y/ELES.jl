@@ -1,0 +1,278 @@
+{
+  "comparison_basis": "S1_2_Draft_v10.docx Table 9 displayed cells versus new Julia results rounded to displayed precision",
+  "fit_count": 18,
+  "all_converged": true,
+  "cells": [
+    {
+      "case": "Ek10re08k_rev1",
+      "boundary": "reference",
+      "original_wind_display": "1.07",
+      "new_wind_display": "1.07",
+      "wind_changed": false,
+      "original_stress_display": "22.1",
+      "new_stress_display": "22.1",
+      "stress_changed": false,
+      "wind_percent": 1.0650390927676123,
+      "stress_percent": 22.14788998223536
+    },
+    {
+      "case": "Ek10re08k_rev1",
+      "boundary": "full-top wind",
+      "original_wind_display": "1.05",
+      "new_wind_display": "1.05",
+      "wind_changed": false,
+      "original_stress_display": "23.2",
+      "new_stress_display": "23.2",
+      "stress_changed": false,
+      "wind_percent": 1.0505186734841399,
+      "stress_percent": 23.164970125818503
+    },
+    {
+      "case": "Ek10re08k_rev1",
+      "boundary": "zero-top flux",
+      "original_wind_display": "1.24",
+      "new_wind_display": "1.24",
+      "wind_changed": false,
+      "original_stress_display": "19.7",
+      "new_stress_display": "19.7",
+      "stress_changed": false,
+      "wind_percent": 1.2360140960266512,
+      "stress_percent": 19.683783598276843
+    },
+    {
+      "case": "Ek10re08kw_rev1",
+      "boundary": "reference",
+      "original_wind_display": "1.09",
+      "new_wind_display": "1.09",
+      "wind_changed": false,
+      "original_stress_display": "21.6",
+      "new_stress_display": "21.6",
+      "stress_changed": false,
+      "wind_percent": 1.089729484509143,
+      "stress_percent": 21.631677993154494
+    },
+    {
+      "case": "Ek10re08kw_rev1",
+      "boundary": "full-top wind",
+      "original_wind_display": "1.08",
+      "new_wind_display": "1.08",
+      "wind_changed": false,
+      "original_stress_display": "22.2",
+      "new_stress_display": "22.2",
+      "stress_changed": false,
+      "wind_percent": 1.0808246955244372,
+      "stress_percent": 22.230213822403744
+    },
+    {
+      "case": "Ek10re08kw_rev1",
+      "boundary": "zero-top flux",
+      "original_wind_display": "1.25",
+      "new_wind_display": "1.25",
+      "wind_changed": false,
+      "original_stress_display": "19.1",
+      "new_stress_display": "19.1",
+      "stress_changed": false,
+      "wind_percent": 1.2473161234182641,
+      "stress_percent": 19.080677570861887
+    },
+    {
+      "case": "Ek10re13k",
+      "boundary": "reference",
+      "original_wind_display": "0.83",
+      "new_wind_display": "0.83",
+      "wind_changed": false,
+      "original_stress_display": "16.5",
+      "new_stress_display": "16.5",
+      "stress_changed": false,
+      "wind_percent": 0.8290654985007031,
+      "stress_percent": 16.51655251282322
+    },
+    {
+      "case": "Ek10re13k",
+      "boundary": "full-top wind",
+      "original_wind_display": "0.85",
+      "new_wind_display": "0.85",
+      "wind_changed": false,
+      "original_stress_display": "16.5",
+      "new_stress_display": "16.5",
+      "stress_changed": false,
+      "wind_percent": 0.8450974888739002,
+      "stress_percent": 16.50212196881612
+    },
+    {
+      "case": "Ek10re13k",
+      "boundary": "zero-top flux",
+      "original_wind_display": "0.95",
+      "new_wind_display": "0.95",
+      "wind_changed": false,
+      "original_stress_display": "13.7",
+      "new_stress_display": "13.7",
+      "stress_changed": false,
+      "wind_percent": 0.945947643883295,
+      "stress_percent": 13.706510942578253
+    },
+    {
+      "case": "Ek10re18k",
+      "boundary": "reference",
+      "original_wind_display": "0.54",
+      "new_wind_display": "0.54",
+      "wind_changed": false,
+      "original_stress_display": "13.0",
+      "new_stress_display": "13.0",
+      "stress_changed": false,
+      "wind_percent": 0.5390471791136364,
+      "stress_percent": 13.034485194862981
+    },
+    {
+      "case": "Ek10re18k",
+      "boundary": "full-top wind",
+      "original_wind_display": "0.56",
+      "new_wind_display": "0.60",
+      "wind_changed": true,
+      "original_stress_display": "13.1",
+      "new_stress_display": "11.4",
+      "stress_changed": true,
+      "wind_percent": 0.6045932949352817,
+      "stress_percent": 11.379432286119512
+    },
+    {
+      "case": "Ek10re18k",
+      "boundary": "zero-top flux",
+      "original_wind_display": "0.66",
+      "new_wind_display": "0.66",
+      "wind_changed": false,
+      "original_stress_display": "11.0",
+      "new_stress_display": "11.0",
+      "stress_changed": false,
+      "wind_percent": 0.6648745348325501,
+      "stress_percent": 11.007298986419636
+    },
+    {
+      "case": "Ek10re30k",
+      "boundary": "reference",
+      "original_wind_display": "0.25",
+      "new_wind_display": "0.25",
+      "wind_changed": false,
+      "original_stress_display": "11.0",
+      "new_stress_display": "11.0",
+      "stress_changed": false,
+      "wind_percent": 0.25102019922326047,
+      "stress_percent": 10.978521339971389
+    },
+    {
+      "case": "Ek10re30k",
+      "boundary": "full-top wind",
+      "original_wind_display": "0.35",
+      "new_wind_display": "0.35",
+      "wind_changed": false,
+      "original_stress_display": "9.7",
+      "new_stress_display": "9.7",
+      "stress_changed": false,
+      "wind_percent": 0.3452453290779904,
+      "stress_percent": 9.730990927261404
+    },
+    {
+      "case": "Ek10re30k",
+      "boundary": "zero-top flux",
+      "original_wind_display": "0.36",
+      "new_wind_display": "0.36",
+      "wind_changed": false,
+      "original_stress_display": "9.4",
+      "new_stress_display": "9.4",
+      "stress_changed": false,
+      "wind_percent": 0.3586746164573649,
+      "stress_percent": 9.385724359697361
+    },
+    {
+      "case": "Ek10re65k",
+      "boundary": "reference",
+      "original_wind_display": "0.36",
+      "new_wind_display": "0.36",
+      "wind_changed": false,
+      "original_stress_display": "12.8",
+      "new_stress_display": "12.8",
+      "stress_changed": false,
+      "wind_percent": 0.3595511935866481,
+      "stress_percent": 12.824287068668921
+    },
+    {
+      "case": "Ek10re65k",
+      "boundary": "full-top wind",
+      "original_wind_display": "0.36",
+      "new_wind_display": "0.36",
+      "wind_changed": false,
+      "original_stress_display": "10.1",
+      "new_stress_display": "10.1",
+      "stress_changed": false,
+      "wind_percent": 0.35520134019991173,
+      "stress_percent": 10.096736280549532
+    },
+    {
+      "case": "Ek10re65k",
+      "boundary": "zero-top flux",
+      "original_wind_display": "0.37",
+      "new_wind_display": "0.37",
+      "wind_changed": false,
+      "original_stress_display": "10.3",
+      "new_stress_display": "10.3",
+      "stress_changed": false,
+      "wind_percent": 0.3691852079127546,
+      "stress_percent": 10.254154417956252
+    }
+  ],
+  "full_top_bottom_error_change_pp": [
+    {
+      "case": "Ek10re08k_rev1",
+      "absolute_change_pp": 0.31812502127752573
+    },
+    {
+      "case": "Ek10re08kw_rev1",
+      "absolute_change_pp": 0.17461922712486633
+    },
+    {
+      "case": "Ek10re13k",
+      "absolute_change_pp": 0.028047172768358664
+    },
+    {
+      "case": "Ek10re18k",
+      "absolute_change_pp": 0.4738935747929558
+    },
+    {
+      "case": "Ek10re30k",
+      "absolute_change_pp": 0.23149000089253313
+    },
+    {
+      "case": "Ek10re65k",
+      "absolute_change_pp": 0.40797279666775754
+    }
+  ],
+  "max_full_top_bottom_error_change_pp": 0.4738935747929558,
+  "zero_flux_stress_reduction_pp": [
+    {
+      "case": "Ek10re08k_rev1",
+      "reduction_pp": 2.464106383958516
+    },
+    {
+      "case": "Ek10re08kw_rev1",
+      "reduction_pp": 2.5510004222926064
+    },
+    {
+      "case": "Ek10re13k",
+      "reduction_pp": 2.8100415702449677
+    },
+    {
+      "case": "Ek10re18k",
+      "reduction_pp": 2.0271862084433447
+    },
+    {
+      "case": "Ek10re30k",
+      "reduction_pp": 1.5927969802740272
+    },
+    {
+      "case": "Ek10re65k",
+      "reduction_pp": 2.5701326507126687
+    }
+  ],
+  "min_zero_flux_stress_reduction_pp": 1.5927969802740272,
+  "max_zero_flux_stress_reduction_pp": 2.8100415702449677
+}
