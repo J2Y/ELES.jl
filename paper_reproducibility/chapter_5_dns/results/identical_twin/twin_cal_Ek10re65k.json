@@ -1,0 +1,817 @@
+{
+  "case": "Ek10re65k",
+  "dns": {
+    "stress_percent": 12.824486810694976,
+    "offset_bottom_percent": 6.498045411128939,
+    "test_wind_percent": 0.3595495272245217
+  },
+  "amplitude": 1.261440996943319,
+  "calibration": [
+    {
+      "amplitude": 1.0,
+      "median_test_wind": 0.28503079263776104
+    },
+    {
+      "amplitude": 1.261440996943319,
+      "median_test_wind": 0.35854961365202787
+    }
+  ],
+  "kstar": {
+    "actual": {
+      "stress_percent": 0.4940843556761486,
+      "offset_bottom_percent": 0.3148281794211297,
+      "test_wind_percent": 0.35563508396932964
+    },
+    "flipped": {
+      "stress_percent": 3.080544147027255,
+      "offset_bottom_percent": 0.8175191993514168,
+      "test_wind_percent": 0.2523861309593884
+    },
+    "surrogate": [
+      {
+        "stress_percent": 1.8130720261724256,
+        "offset_bottom_percent": 1.3841798269325547,
+        "test_wind_percent": 0.2726040560635576
+      },
+      {
+        "stress_percent": 1.3948304593712764,
+        "offset_bottom_percent": 1.1811819671798829,
+        "test_wind_percent": 0.3139778909737183
+      },
+      {
+        "stress_percent": 1.0226909739347123,
+        "offset_bottom_percent": 0.922907038345158,
+        "test_wind_percent": 0.41379639364359355
+      },
+      {
+        "stress_percent": 1.394255887961992,
+        "offset_bottom_percent": 1.0745034816745986,
+        "test_wind_percent": 0.39659361058352854
+      },
+      {
+        "stress_percent": 4.152566154094766,
+        "offset_bottom_percent": 2.6508276524588745,
+        "test_wind_percent": 0.3289904449028499
+      },
+      {
+        "stress_percent": 2.8029604763448495,
+        "offset_bottom_percent": 1.8542911321539426,
+        "test_wind_percent": 0.37834900258301035
+      },
+      {
+        "stress_percent": 1.4108859805333365,
+        "offset_bottom_percent": 0.8670275430143888,
+        "test_wind_percent": 0.28069760176180497
+      },
+      {
+        "stress_percent": 1.861288347533621,
+        "offset_bottom_percent": 1.5850446710021886,
+        "test_wind_percent": 0.2598869196619535
+      },
+      {
+        "stress_percent": 0.974345968424737,
+        "offset_bottom_percent": 0.853925025600676,
+        "test_wind_percent": 0.3519147096543182
+      },
+      {
+        "stress_percent": 1.3781860351338135,
+        "offset_bottom_percent": 0.7991893181271527,
+        "test_wind_percent": 0.39646861181005383
+      },
+      {
+        "stress_percent": 1.6656101773858998,
+        "offset_bottom_percent": 0.5747526351995514,
+        "test_wind_percent": 0.3190924519025062
+      },
+      {
+        "stress_percent": 1.5247228262394374,
+        "offset_bottom_percent": 1.0396778495788146,
+        "test_wind_percent": 0.39392072883248475
+      },
+      {
+        "stress_percent": 2.3049416747021723,
+        "offset_bottom_percent": 1.7361812774047092,
+        "test_wind_percent": 0.3861743916419912
+      },
+      {
+        "stress_percent": 1.8479759416020431,
+        "offset_bottom_percent": 1.4570986880039722,
+        "test_wind_percent": 0.296711503663733
+      },
+      {
+        "stress_percent": 1.9241718378368264,
+        "offset_bottom_percent": 1.5212986319132504,
+        "test_wind_percent": 0.379219196326236
+      },
+      {
+        "stress_percent": 1.8504693977850575,
+        "offset_bottom_percent": 1.2543164492841505,
+        "test_wind_percent": 0.31305220302659004
+      },
+      {
+        "stress_percent": 2.317257394528717,
+        "offset_bottom_percent": 1.7975571580224021,
+        "test_wind_percent": 0.3725888425239556
+      },
+      {
+        "stress_percent": 3.123314526579391,
+        "offset_bottom_percent": 2.1206877474692716,
+        "test_wind_percent": 0.22715662293405584
+      },
+      {
+        "stress_percent": 1.7820536364638546,
+        "offset_bottom_percent": 1.275250821258993,
+        "test_wind_percent": 0.18252166729276897
+      },
+      {
+        "stress_percent": 1.2746834048167885,
+        "offset_bottom_percent": 0.7959093999223192,
+        "test_wind_percent": 0.37778542320286856
+      },
+      {
+        "stress_percent": 1.1836210968776972,
+        "offset_bottom_percent": 1.0413193389939548,
+        "test_wind_percent": 0.36737314860157283
+      },
+      {
+        "stress_percent": 1.3422223625611818,
+        "offset_bottom_percent": 0.855558053052914,
+        "test_wind_percent": 0.3926407669850708
+      },
+      {
+        "stress_percent": 1.2896911473426995,
+        "offset_bottom_percent": 1.130535159056314,
+        "test_wind_percent": 0.3524927416575527
+      },
+      {
+        "stress_percent": 2.2463403230347407,
+        "offset_bottom_percent": 1.1819241010200634,
+        "test_wind_percent": 0.32475402428674394
+      },
+      {
+        "stress_percent": 2.5970260176285254,
+        "offset_bottom_percent": 1.8108972810491588,
+        "test_wind_percent": 0.358592596872616
+      },
+      {
+        "stress_percent": 1.337451607444398,
+        "offset_bottom_percent": 1.0587655898330361,
+        "test_wind_percent": 0.3283084055681217
+      },
+      {
+        "stress_percent": 0.7009904364993151,
+        "offset_bottom_percent": 0.319133862714778,
+        "test_wind_percent": 0.41258996657818364
+      },
+      {
+        "stress_percent": 1.1549925602305138,
+        "offset_bottom_percent": 0.8856440418265511,
+        "test_wind_percent": 0.36989958530696093
+      },
+      {
+        "stress_percent": 2.2617981361131063,
+        "offset_bottom_percent": 1.502654980006094,
+        "test_wind_percent": 0.3310915704587744
+      },
+      {
+        "stress_percent": 1.4491311206815496,
+        "offset_bottom_percent": 1.1381152814707702,
+        "test_wind_percent": 0.4112994304688056
+      },
+      {
+        "stress_percent": 0.9596648901912631,
+        "offset_bottom_percent": 0.7232563365654393,
+        "test_wind_percent": 0.3947499292144003
+      },
+      {
+        "stress_percent": 0.7916634958820522,
+        "offset_bottom_percent": 0.49196919731060523,
+        "test_wind_percent": 0.31962698096292586
+      },
+      {
+        "stress_percent": 0.9765438600866738,
+        "offset_bottom_percent": 0.23715602702677305,
+        "test_wind_percent": 0.34385209329802774
+      },
+      {
+        "stress_percent": 3.5703087732511527,
+        "offset_bottom_percent": 2.672626430385462,
+        "test_wind_percent": 0.3217909496018877
+      },
+      {
+        "stress_percent": 1.2654275752529356,
+        "offset_bottom_percent": 1.0973251830249746,
+        "test_wind_percent": 0.39734720351399294
+      },
+      {
+        "stress_percent": 1.1522321994660638,
+        "offset_bottom_percent": 0.7930827201325057,
+        "test_wind_percent": 0.36827317483886024
+      },
+      {
+        "stress_percent": 0.9288016180295913,
+        "offset_bottom_percent": 0.4732349261282659,
+        "test_wind_percent": 0.37420519627708787
+      },
+      {
+        "stress_percent": 2.9374489706014963,
+        "offset_bottom_percent": 1.0992128472744673,
+        "test_wind_percent": 0.31197234840679183
+      },
+      {
+        "stress_percent": 1.6374259555103559,
+        "offset_bottom_percent": 1.076443095496505,
+        "test_wind_percent": 0.40932666258472045
+      },
+      {
+        "stress_percent": 1.0995031935544857,
+        "offset_bottom_percent": 0.5236642404433606,
+        "test_wind_percent": 0.34178729953083364
+      },
+      {
+        "stress_percent": 2.815358750710149,
+        "offset_bottom_percent": 1.9260165608657818,
+        "test_wind_percent": 0.34930816728874836
+      },
+      {
+        "stress_percent": 1.5597657220577832,
+        "offset_bottom_percent": 1.0617651120356384,
+        "test_wind_percent": 0.38229629947799726
+      },
+      {
+        "stress_percent": 2.220307488970326,
+        "offset_bottom_percent": 1.8371565574127107,
+        "test_wind_percent": 0.3609158264679964
+      },
+      {
+        "stress_percent": 1.9566675436695986,
+        "offset_bottom_percent": 1.0993180517767718,
+        "test_wind_percent": 0.3017302797784568
+      },
+      {
+        "stress_percent": 0.8848518690853427,
+        "offset_bottom_percent": 0.5915879964903574,
+        "test_wind_percent": 0.4060126934175737
+      },
+      {
+        "stress_percent": 0.955876537521386,
+        "offset_bottom_percent": 0.9312588071148635,
+        "test_wind_percent": 0.3890718640589324
+      },
+      {
+        "stress_percent": 1.0177733861145686,
+        "offset_bottom_percent": 0.3820580762417138,
+        "test_wind_percent": 0.3790416173273653
+      },
+      {
+        "stress_percent": 1.2113086760148515,
+        "offset_bottom_percent": 0.47019611208293904,
+        "test_wind_percent": 0.41763367799101714
+      },
+      {
+        "stress_percent": 1.5180373667401252,
+        "offset_bottom_percent": 0.9341257422763506,
+        "test_wind_percent": 0.34733473967160533
+      },
+      {
+        "stress_percent": 0.5250459766341422,
+        "offset_bottom_percent": 0.43133078564732485,
+        "test_wind_percent": 0.3753481653795266
+      },
+      {
+        "stress_percent": 2.1079935040316347,
+        "offset_bottom_percent": 1.5000286821226905,
+        "test_wind_percent": 0.3697536256747009
+      },
+      {
+        "stress_percent": 1.7076546085075348,
+        "offset_bottom_percent": 1.1472858205442358,
+        "test_wind_percent": 0.36004232508196893
+      },
+      {
+        "stress_percent": 0.8294771224344136,
+        "offset_bottom_percent": 0.23920768548176755,
+        "test_wind_percent": 0.3770001322191357
+      },
+      {
+        "stress_percent": 1.7239902335948747,
+        "offset_bottom_percent": 0.9565788137753395,
+        "test_wind_percent": 0.3630045715389934
+      },
+      {
+        "stress_percent": 1.5212598244260702,
+        "offset_bottom_percent": 0.7627649208446039,
+        "test_wind_percent": 0.3718550409359747
+      },
+      {
+        "stress_percent": 1.5922929788673021,
+        "offset_bottom_percent": 1.266757872557218,
+        "test_wind_percent": 0.34159095412125334
+      },
+      {
+        "stress_percent": 2.00503627036636,
+        "offset_bottom_percent": 1.194257972879557,
+        "test_wind_percent": 0.31092316206583215
+      },
+      {
+        "stress_percent": 1.3179928294682886,
+        "offset_bottom_percent": 0.770174439104877,
+        "test_wind_percent": 0.29732462521128644
+      },
+      {
+        "stress_percent": 1.4002643498883747,
+        "offset_bottom_percent": 0.7196488982599142,
+        "test_wind_percent": 0.366350112621463
+      },
+      {
+        "stress_percent": 1.290950582092111,
+        "offset_bottom_percent": 0.5846080878199835,
+        "test_wind_percent": 0.34102768554737284
+      },
+      {
+        "stress_percent": 3.111447418423973,
+        "offset_bottom_percent": 2.3030769450590483,
+        "test_wind_percent": 0.37272470515323275
+      },
+      {
+        "stress_percent": 2.281052855303511,
+        "offset_bottom_percent": 1.6310334804517284,
+        "test_wind_percent": 0.3817772386863218
+      },
+      {
+        "stress_percent": 1.1954996170788337,
+        "offset_bottom_percent": 0.3658379027803339,
+        "test_wind_percent": 0.3848255379161166
+      },
+      {
+        "stress_percent": 0.9218629571185055,
+        "offset_bottom_percent": 0.5425628740123315,
+        "test_wind_percent": 0.41163061436676024
+      },
+      {
+        "stress_percent": 1.3357947782503505,
+        "offset_bottom_percent": 1.3052529415274683,
+        "test_wind_percent": 0.3598302671819249
+      },
+      {
+        "stress_percent": 1.8517234066635055,
+        "offset_bottom_percent": 1.3979059966825902,
+        "test_wind_percent": 0.35833616901942983
+      },
+      {
+        "stress_percent": 1.8926993743853366,
+        "offset_bottom_percent": 1.509062086639188,
+        "test_wind_percent": 0.29883202347057924
+      },
+      {
+        "stress_percent": 1.4588027132194374,
+        "offset_bottom_percent": 0.9295510784591128,
+        "test_wind_percent": 0.328110542001604
+      },
+      {
+        "stress_percent": 1.565020473816059,
+        "offset_bottom_percent": 0.6700096521371766,
+        "test_wind_percent": 0.3140371269004258
+      },
+      {
+        "stress_percent": 1.2972355027261324,
+        "offset_bottom_percent": 1.3730574857574402,
+        "test_wind_percent": 0.28572446910189603
+      },
+      {
+        "stress_percent": 1.4004930900921062,
+        "offset_bottom_percent": 1.16050014058605,
+        "test_wind_percent": 0.3954837683065796
+      },
+      {
+        "stress_percent": 1.598983511916608,
+        "offset_bottom_percent": 1.130580588936835,
+        "test_wind_percent": 0.4090764205602501
+      },
+      {
+        "stress_percent": 2.5212771076847194,
+        "offset_bottom_percent": 1.5668015034702731,
+        "test_wind_percent": 0.3325730461553634
+      },
+      {
+        "stress_percent": 2.8332821777031203,
+        "offset_bottom_percent": 2.263820443391492,
+        "test_wind_percent": 0.3097312040896308
+      },
+      {
+        "stress_percent": 2.597370195056101,
+        "offset_bottom_percent": 1.9881402196383693,
+        "test_wind_percent": 0.38325833441109924
+      },
+      {
+        "stress_percent": 1.3533845146485655,
+        "offset_bottom_percent": 0.883705257453372,
+        "test_wind_percent": 0.3848767630028541
+      },
+      {
+        "stress_percent": 2.23382718992969,
+        "offset_bottom_percent": 1.7278779437526308,
+        "test_wind_percent": 0.18777436727501123
+      },
+      {
+        "stress_percent": 3.312866853051619,
+        "offset_bottom_percent": 1.9595747042529699,
+        "test_wind_percent": 0.3038670264027425
+      },
+      {
+        "stress_percent": 2.008281522727862,
+        "offset_bottom_percent": 0.9356336474994299,
+        "test_wind_percent": 0.358829081911175
+      },
+      {
+        "stress_percent": 1.0013512024997495,
+        "offset_bottom_percent": 0.3188598603933717,
+        "test_wind_percent": 0.2917388612438562
+      },
+      {
+        "stress_percent": 3.773024118092569,
+        "offset_bottom_percent": 2.8912912080543025,
+        "test_wind_percent": 0.257103173872023
+      },
+      {
+        "stress_percent": 1.0464131741377982,
+        "offset_bottom_percent": 0.9568357191418567,
+        "test_wind_percent": 0.38269057530192296
+      },
+      {
+        "stress_percent": 2.9290635239819705,
+        "offset_bottom_percent": 1.5645635629652082,
+        "test_wind_percent": 0.35662422959916995
+      },
+      {
+        "stress_percent": 1.741275060526851,
+        "offset_bottom_percent": 0.9907267004690895,
+        "test_wind_percent": 0.3369240833331529
+      },
+      {
+        "stress_percent": 1.3704754283743512,
+        "offset_bottom_percent": 1.0204916994180935,
+        "test_wind_percent": 0.27532965741567594
+      },
+      {
+        "stress_percent": 1.7346237763335308,
+        "offset_bottom_percent": 1.5205645261360698,
+        "test_wind_percent": 0.35262482388105043
+      },
+      {
+        "stress_percent": 1.360355010246009,
+        "offset_bottom_percent": 0.8731787031906832,
+        "test_wind_percent": 0.37693436827208404
+      },
+      {
+        "stress_percent": 2.641800878676769,
+        "offset_bottom_percent": 1.5910736561529801,
+        "test_wind_percent": 0.1791206921950053
+      },
+      {
+        "stress_percent": 1.3038624228697546,
+        "offset_bottom_percent": 0.9243830313201394,
+        "test_wind_percent": 0.41432022635783056
+      },
+      {
+        "stress_percent": 2.050273757306936,
+        "offset_bottom_percent": 0.4557680744858251,
+        "test_wind_percent": 0.29322089581022487
+      },
+      {
+        "stress_percent": 1.386911863959096,
+        "offset_bottom_percent": 1.2066702343728593,
+        "test_wind_percent": 0.39557029884279254
+      },
+      {
+        "stress_percent": 2.3641812237517783,
+        "offset_bottom_percent": 1.8653126154161719,
+        "test_wind_percent": 0.28223647703045857
+      },
+      {
+        "stress_percent": 1.7105877687543614,
+        "offset_bottom_percent": 0.8818631682317049,
+        "test_wind_percent": 0.40212990843242463
+      },
+      {
+        "stress_percent": 2.0683209086389294,
+        "offset_bottom_percent": 1.4193189258005456,
+        "test_wind_percent": 0.28346772404165116
+      },
+      {
+        "stress_percent": 2.510048246106112,
+        "offset_bottom_percent": 1.8888101447416579,
+        "test_wind_percent": 0.3739340620868792
+      },
+      {
+        "stress_percent": 1.1725546566647065,
+        "offset_bottom_percent": 0.4433514975930478,
+        "test_wind_percent": 0.4026817228868716
+      },
+      {
+        "stress_percent": 2.2894469221111646,
+        "offset_bottom_percent": 1.8257570657302,
+        "test_wind_percent": 0.40127637699970736
+      },
+      {
+        "stress_percent": 1.0141707323913227,
+        "offset_bottom_percent": 0.576586267725813,
+        "test_wind_percent": 0.4246291436876827
+      },
+      {
+        "stress_percent": 0.6943698067086563,
+        "offset_bottom_percent": 0.5648169658361403,
+        "test_wind_percent": 0.4003299603712136
+      },
+      {
+        "stress_percent": 2.347498781119346,
+        "offset_bottom_percent": 0.7974850873658468,
+        "test_wind_percent": 0.35146469329068664
+      }
+    ],
+    "summary": {
+      "n": 100,
+      "stress_median": 1.562393097936921,
+      "stress_p95": 3.112040773831744,
+      "stress_max": 4.152566154094766,
+      "offset_median": 1.0754732885855518,
+      "offset_max": 2.8912912080543025,
+      "test_wind_median": 0.3599362961319469,
+      "dns_exceeds_all": true
+    }
+  },
+  "kwind": {
+    "actual": {
+      "stress_percent": 8.747300696216852e-08,
+      "offset_bottom_percent": 1.4489484794694856e-08,
+      "test_wind_percent": 0.35954952879130475
+    },
+    "flipped": {
+      "stress_percent": 0.9241723877368836,
+      "offset_bottom_percent": 0.35359737674933944,
+      "test_wind_percent": 0.3539698918916977
+    },
+    "surrogate": [
+      {
+        "stress_percent": 3.0260613892093122,
+        "offset_bottom_percent": 0.5966125335160216,
+        "test_wind_percent": 0.31407109000721023
+      },
+      {
+        "stress_percent": 1.2663374261524343,
+        "offset_bottom_percent": 1.2126882258959037,
+        "test_wind_percent": 0.34183245591791434
+      },
+      {
+        "stress_percent": 3.910769459580457,
+        "offset_bottom_percent": 0.40374442898054397,
+        "test_wind_percent": 0.3322827817792421
+      },
+      {
+        "stress_percent": 3.056543832220684,
+        "offset_bottom_percent": 0.9313921673605259,
+        "test_wind_percent": 0.34635261789964517
+      },
+      {
+        "stress_percent": 3.3554316075543453,
+        "offset_bottom_percent": 2.3699476743387384,
+        "test_wind_percent": 0.3714617152328303
+      },
+      {
+        "stress_percent": 0.9515432958850452,
+        "offset_bottom_percent": 0.30915183090305887,
+        "test_wind_percent": 0.36830186362442907
+      },
+      {
+        "stress_percent": 6.226810230271653,
+        "offset_bottom_percent": 0.9183919405322359,
+        "test_wind_percent": 0.21006015336030776
+      },
+      {
+        "stress_percent": 2.4725006733584602,
+        "offset_bottom_percent": 0.8471959194833941,
+        "test_wind_percent": 0.4031089803889325
+      },
+      {
+        "stress_percent": 3.090661360433083,
+        "offset_bottom_percent": 1.1656543897616465,
+        "test_wind_percent": 0.26355343326278147
+      },
+      {
+        "stress_percent": 2.387940883913248,
+        "offset_bottom_percent": 0.7195782574452296,
+        "test_wind_percent": 0.37854930972111983
+      },
+      {
+        "stress_percent": 2.5902644833825113,
+        "offset_bottom_percent": 0.1494105936401364,
+        "test_wind_percent": 0.28898139086212865
+      },
+      {
+        "stress_percent": 3.452436702155869,
+        "offset_bottom_percent": 0.46310426055521725,
+        "test_wind_percent": 0.34044371950856805
+      },
+      {
+        "stress_percent": 2.1723737859347074,
+        "offset_bottom_percent": 0.8991120439709699,
+        "test_wind_percent": 0.32946281134262084
+      },
+      {
+        "stress_percent": 3.147038790691891,
+        "offset_bottom_percent": 1.25156210597818,
+        "test_wind_percent": 0.3392680018589546
+      },
+      {
+        "stress_percent": 1.7807776046880281,
+        "offset_bottom_percent": 1.55018788589075,
+        "test_wind_percent": 0.2734541908638367
+      },
+      {
+        "stress_percent": 3.3330222532453977,
+        "offset_bottom_percent": 0.6045442862789899,
+        "test_wind_percent": 0.3164850120491287
+      },
+      {
+        "stress_percent": 2.2765775494599283,
+        "offset_bottom_percent": 0.9320816375855667,
+        "test_wind_percent": 0.40518583377394835
+      },
+      {
+        "stress_percent": 3.5827530545200847,
+        "offset_bottom_percent": 1.1725987740918808,
+        "test_wind_percent": 0.2651120928945116
+      },
+      {
+        "stress_percent": 4.870967086940148,
+        "offset_bottom_percent": 0.693706000594878,
+        "test_wind_percent": 0.25711021629949593
+      },
+      {
+        "stress_percent": 2.4166669121109274,
+        "offset_bottom_percent": 1.1037504627360226,
+        "test_wind_percent": 0.3249635584204082
+      },
+      {
+        "stress_percent": 1.9577263717271902,
+        "offset_bottom_percent": 1.0318168105499115,
+        "test_wind_percent": 0.40810190185563344
+      },
+      {
+        "stress_percent": 4.556535911763271,
+        "offset_bottom_percent": 1.2984688522901622,
+        "test_wind_percent": 0.3265732372905951
+      },
+      {
+        "stress_percent": 2.8934523462663697,
+        "offset_bottom_percent": 1.5415904821553843,
+        "test_wind_percent": 0.23232005598899066
+      },
+      {
+        "stress_percent": 0.6165181217021136,
+        "offset_bottom_percent": 0.21422075317880387,
+        "test_wind_percent": 0.42115642857540325
+      },
+      {
+        "stress_percent": 1.2412299515614675,
+        "offset_bottom_percent": 0.607251073761475,
+        "test_wind_percent": 0.4174718673985146
+      },
+      {
+        "stress_percent": 2.159212505543257,
+        "offset_bottom_percent": 0.822227295425261,
+        "test_wind_percent": 0.3771266834835065
+      },
+      {
+        "stress_percent": 2.9089300823403987,
+        "offset_bottom_percent": 0.5442063855966027,
+        "test_wind_percent": 0.4335318023811408
+      },
+      {
+        "stress_percent": 1.5562761710835304,
+        "offset_bottom_percent": 1.3502267439310942,
+        "test_wind_percent": 0.3504071278268423
+      },
+      {
+        "stress_percent": 0.8503623171908935,
+        "offset_bottom_percent": 0.7301071486825562,
+        "test_wind_percent": 0.3899303756069824
+      },
+      {
+        "stress_percent": 2.3367264143920146,
+        "offset_bottom_percent": 1.7671498953086542,
+        "test_wind_percent": 0.3614764262400639
+      },
+      {
+        "stress_percent": 3.137776493039187,
+        "offset_bottom_percent": 0.7609154401620646,
+        "test_wind_percent": 0.3486790969152042
+      },
+      {
+        "stress_percent": 2.3045825336104087,
+        "offset_bottom_percent": 1.4094919530731052,
+        "test_wind_percent": 0.23806694215866325
+      },
+      {
+        "stress_percent": 1.594320017271543,
+        "offset_bottom_percent": 0.6444831003590886,
+        "test_wind_percent": 0.36034319312714846
+      },
+      {
+        "stress_percent": 2.1753475761702616,
+        "offset_bottom_percent": 0.5752493673648713,
+        "test_wind_percent": 0.39077796888254657
+      },
+      {
+        "stress_percent": 2.745943552040657,
+        "offset_bottom_percent": 1.384091630792294,
+        "test_wind_percent": 0.2468378695121553
+      },
+      {
+        "stress_percent": 2.891232774082382,
+        "offset_bottom_percent": 1.0904158014626593,
+        "test_wind_percent": 0.35892922097614505
+      },
+      {
+        "stress_percent": 4.051344266878823,
+        "offset_bottom_percent": 0.7554253189636535,
+        "test_wind_percent": 0.28104248907070684
+      },
+      {
+        "stress_percent": 2.113777169054613,
+        "offset_bottom_percent": 0.9170415503554616,
+        "test_wind_percent": 0.30356934213589587
+      },
+      {
+        "stress_percent": 1.218693866783777,
+        "offset_bottom_percent": 1.0025604860249993,
+        "test_wind_percent": 0.3601268930229134
+      },
+      {
+        "stress_percent": 4.985648041333509,
+        "offset_bottom_percent": 0.6316966876440769,
+        "test_wind_percent": 0.2795993683058575
+      },
+      {
+        "stress_percent": 1.6465004414938655,
+        "offset_bottom_percent": 1.0902631042006719,
+        "test_wind_percent": 0.3936998548092439
+      },
+      {
+        "stress_percent": 1.695598196630212,
+        "offset_bottom_percent": 1.1480530227898043,
+        "test_wind_percent": 0.3811651392386296
+      },
+      {
+        "stress_percent": 3.2267083970936437,
+        "offset_bottom_percent": 1.1584367182399409,
+        "test_wind_percent": 0.372421249798892
+      },
+      {
+        "stress_percent": 1.8750001677673833,
+        "offset_bottom_percent": 1.4209852282985878,
+        "test_wind_percent": 0.33336250577694687
+      },
+      {
+        "stress_percent": 2.2349683347896696,
+        "offset_bottom_percent": 0.9317560760104092,
+        "test_wind_percent": 0.31431245207562847
+      },
+      {
+        "stress_percent": 1.1908217999015662,
+        "offset_bottom_percent": 0.34939111555900926,
+        "test_wind_percent": 0.33419409518939974
+      },
+      {
+        "stress_percent": 1.4528141041022515,
+        "offset_bottom_percent": 0.07280098998563038,
+        "test_wind_percent": 0.40060384910829216
+      },
+      {
+        "stress_percent": 2.4457802803634308,
+        "offset_bottom_percent": 0.6760698987835542,
+        "test_wind_percent": 0.3695113362270972
+      },
+      {
+        "stress_percent": 2.237122863120737,
+        "offset_bottom_percent": 1.3861015283468379,
+        "test_wind_percent": 0.3779116900500454
+      },
+      {
+        "stress_percent": 2.616371871682684,
+        "offset_bottom_percent": 1.8074634973793202,
+        "test_wind_percent": 0.33708189687673945
+      }
+    ],
+    "summary": {
+      "n": 50,
+      "stress_median": 2.4023038980120877,
+      "stress_p95": 4.729473058110552,
+      "stress_max": 6.226810230271653,
+      "offset_median": 0.924892053946381,
+      "offset_max": 2.3699476743387384,
+      "test_wind_median": 0.3440925369087797,
+      "dns_exceeds_all": true
+    }
+  }
+}

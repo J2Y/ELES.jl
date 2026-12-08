@@ -1,0 +1,119 @@
+{
+  "case": "Ek10re13k",
+  "U": [
+    {
+      "success": true,
+      "test_wind_percent": 0.8290654621941593,
+      "stress_percent": 16.516596090366246,
+      "offset_bottom_percent": 10.635568050928935,
+      "model_top_flux_over_bottom_percent": 9.416938859928827,
+      "dns_top_flux_over_bottom_percent": 1.3354310720440599,
+      "fit_top_y_over_dtau": 0.987254,
+      "zmax": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.8370839758293462,
+      "stress_percent": 16.76096721323541,
+      "offset_bottom_percent": 10.705337294633878,
+      "model_top_flux_over_bottom_percent": 10.343518190784565,
+      "dns_top_flux_over_bottom_percent": 0.4966299190244597,
+      "fit_top_y_over_dtau": 1.24056,
+      "zmax": 1.25
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.8418224079274365,
+      "stress_percent": 16.878905048802718,
+      "offset_bottom_percent": 10.751782198900225,
+      "model_top_flux_over_bottom_percent": 11.347717647828592,
+      "dns_top_flux_over_bottom_percent": 0.1401661615363676,
+      "fit_top_y_over_dtau": 1.48937,
+      "zmax": 1.5
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.8450974852297871,
+      "stress_percent": 16.502118688124746,
+      "offset_bottom_percent": 10.6635914770834,
+      "model_top_flux_over_bottom_percent": 10.635745203697608,
+      "dns_top_flux_over_bottom_percent": 0.11366451114598956,
+      "fit_top_y_over_dtau": 1.617,
+      "zmax": 99.0
+    }
+  ],
+  "F": [
+    {
+      "success": true,
+      "test_wind_percent": 0.9459476240788887,
+      "stress_percent": 13.706525579520525,
+      "offset_bottom_percent": 9.757244622297335,
+      "model_top_flux_over_bottom_percent": 0.0,
+      "dns_top_flux_over_bottom_percent": 1.3354310720440599,
+      "fit_top_y_over_dtau": 0.987254,
+      "zmax": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.854082816657946,
+      "stress_percent": 15.079835789805761,
+      "offset_bottom_percent": 10.247212259359813,
+      "model_top_flux_over_bottom_percent": 6.086312253044729e-17,
+      "dns_top_flux_over_bottom_percent": 0.11366451114598956,
+      "fit_top_y_over_dtau": 1.617,
+      "zmax": 99.0
+    }
+  ],
+  "L": [
+    {
+      "success": true,
+      "test_wind_percent": 0.8303022758073878,
+      "stress_percent": 15.923919581476468,
+      "offset_bottom_percent": 10.15705039343071,
+      "model_top_flux_over_bottom_percent": 9.25083153591802,
+      "dns_top_flux_over_bottom_percent": 1.3354310720440599,
+      "fit_top_y_over_dtau": 0.987254,
+      "lam": 0.01
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.8917064550639987,
+      "stress_percent": 12.384271478607436,
+      "offset_bottom_percent": 7.174496217033394,
+      "model_top_flux_over_bottom_percent": 8.197803228497376,
+      "dns_top_flux_over_bottom_percent": 1.3354310720440599,
+      "fit_top_y_over_dtau": 0.987254,
+      "lam": 0.1
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.168438004196389,
+      "stress_percent": 8.13611756601793,
+      "offset_bottom_percent": 2.091088724185797,
+      "model_top_flux_over_bottom_percent": 6.59991217431317,
+      "dns_top_flux_over_bottom_percent": 1.3354310720440599,
+      "fit_top_y_over_dtau": 0.987254,
+      "lam": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.3308570276199252,
+      "stress_percent": 7.929498207762119,
+      "offset_bottom_percent": 0.35643498573707244,
+      "model_top_flux_over_bottom_percent": 6.533693257755455,
+      "dns_top_flux_over_bottom_percent": 1.3354310720440599,
+      "fit_top_y_over_dtau": 0.987254,
+      "lam": 10.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.3687924467208978,
+      "stress_percent": 7.980527579854327,
+      "offset_bottom_percent": 0.03957062773523484,
+      "model_top_flux_over_bottom_percent": 6.577351265669012,
+      "dns_top_flux_over_bottom_percent": 1.3354310720440599,
+      "fit_top_y_over_dtau": 0.987254,
+      "lam": 100.0
+    }
+  ]
+}

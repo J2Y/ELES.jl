@@ -1,6 +1,8 @@
 # Chapter 5: DNS reconstructions
 
 The Figure 5 and 6 notebooks read the saved ensemble and budget results.
+[`BOUNDARY_STUDY.md`](BOUNDARY_STUDY.md) describes the upper-boundary
+sensitivity analysis and the observed dependence on local optimization.
 Input DNS files and their converted CSVs are obtained separately and are not
 checked into the repository. From the repository root:
 
@@ -49,3 +51,19 @@ optimized Julia fits all reported convergence; their maximum difference from
 the saved excluded-height scores was about `0.00037` percentage points. The
 latter includes optimizer stopping and local-solution differences and is not
 a machine-precision comparison of the same parameter vector.
+
+`results/identical_twin/` stores the six original Table 7 surrogate result
+sets, including the 100 and 50 fitted outcomes for the two choices of truth.
+`julia --project=paper_reproducibility/shared paper_reproducibility/chapter_5_dns/summarize_original_twins.jl`
+checks their summary statistics. This is a check of stored outcomes, not a
+regeneration of the original phase-randomized surrogates or their refits.
+`identical_twin.jl` implements the calibrated surrogate and refitting procedure
+in Julia. It uses Julia's RNG and Optim rather than the historical NumPy/SciPy
+implementations, so the same numerical seed does not reproduce the original
+samples. A minimal one-calibration, one-sample-per-truth execution completed
+with all refits converged; the full 100/50 new-surrogate calculation has not
+been rerun.
+
+```sh
+julia --project=paper_reproducibility/shared paper_reproducibility/chapter_5_dns/identical_twin.jl paper_reproducibility/chapter_5_dns/data/source Ek10re08k_rev1 1 1 1 20261206 /tmp/twin_test.json
+```

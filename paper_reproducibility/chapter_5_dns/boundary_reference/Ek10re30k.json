@@ -1,0 +1,119 @@
+{
+  "case": "Ek10re30k",
+  "U": [
+    {
+      "success": true,
+      "test_wind_percent": 0.25101987807142634,
+      "stress_percent": 10.97853826722008,
+      "offset_bottom_percent": 6.51861889442506,
+      "model_top_flux_over_bottom_percent": 6.693638893129895,
+      "dns_top_flux_over_bottom_percent": 1.351420726757774,
+      "fit_top_y_over_dtau": 0.997642,
+      "zmax": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.281725476577328,
+      "stress_percent": 10.686173961368164,
+      "offset_bottom_percent": 6.464698580704293,
+      "model_top_flux_over_bottom_percent": 5.970236130934215,
+      "dns_top_flux_over_bottom_percent": 0.34790308533479913,
+      "fit_top_y_over_dtau": 1.24828,
+      "zmax": 1.25
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.34084952633435023,
+      "stress_percent": 9.581309849301588,
+      "offset_bottom_percent": 6.233709380935205,
+      "model_top_flux_over_bottom_percent": 0.677135233972527,
+      "dns_top_flux_over_bottom_percent": 0.26857887446876993,
+      "fit_top_y_over_dtau": 1.48621,
+      "zmax": 1.5
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.3452448334239392,
+      "stress_percent": 9.731013756685343,
+      "offset_bottom_percent": 6.28713914969822,
+      "model_top_flux_over_bottom_percent": 0.375965180908073,
+      "dns_top_flux_over_bottom_percent": 0.22126871030391507,
+      "fit_top_y_over_dtau": 1.7741,
+      "zmax": 99.0
+    }
+  ],
+  "F": [
+    {
+      "success": true,
+      "test_wind_percent": 0.35867465676320653,
+      "stress_percent": 9.38572297982619,
+      "offset_bottom_percent": 6.12232824178999,
+      "model_top_flux_over_bottom_percent": 1.1264032487345063e-15,
+      "dns_top_flux_over_bottom_percent": 1.351420726757774,
+      "fit_top_y_over_dtau": 0.997642,
+      "zmax": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.3466600609748126,
+      "stress_percent": 9.67809307641749,
+      "offset_bottom_percent": 6.268217766986866,
+      "model_top_flux_over_bottom_percent": 9.671196446593354e-17,
+      "dns_top_flux_over_bottom_percent": 0.22126871030391507,
+      "fit_top_y_over_dtau": 1.7741,
+      "zmax": 99.0
+    }
+  ],
+  "L": [
+    {
+      "success": true,
+      "test_wind_percent": 0.25170907586388436,
+      "stress_percent": 10.724064559657542,
+      "offset_bottom_percent": 6.300194085035272,
+      "model_top_flux_over_bottom_percent": 6.592365581856408,
+      "dns_top_flux_over_bottom_percent": 1.351420726757774,
+      "fit_top_y_over_dtau": 0.997642,
+      "lam": 0.01
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.29657248989425133,
+      "stress_percent": 9.275590830700693,
+      "offset_bottom_percent": 4.975795812415322,
+      "model_top_flux_over_bottom_percent": 6.017883197482177,
+      "dns_top_flux_over_bottom_percent": 1.351420726757774,
+      "fit_top_y_over_dtau": 0.997642,
+      "lam": 0.1
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.5718811120889968,
+      "stress_percent": 7.240339269826375,
+      "offset_bottom_percent": 2.199795565996724,
+      "model_top_flux_over_bottom_percent": 5.458121506484897,
+      "dns_top_flux_over_bottom_percent": 1.351420726757774,
+      "fit_top_y_over_dtau": 0.997642,
+      "lam": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.8471621278608658,
+      "stress_percent": 7.00381999091307,
+      "offset_bottom_percent": 0.39260181070986927,
+      "model_top_flux_over_bottom_percent": 5.705111251221205,
+      "dns_top_flux_over_bottom_percent": 1.351420726757774,
+      "fit_top_y_over_dtau": 0.997642,
+      "lam": 10.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 0.9054305172157452,
+      "stress_percent": 7.055890578071044,
+      "offset_bottom_percent": 0.04275258444156432,
+      "model_top_flux_over_bottom_percent": 5.771886113229114,
+      "dns_top_flux_over_bottom_percent": 1.351420726757774,
+      "fit_top_y_over_dtau": 0.997642,
+      "lam": 100.0
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "case": "Ek10re08k_rev1",
+  "U": [
+    {
+      "success": true,
+      "test_wind_percent": 1.0650392803932314,
+      "stress_percent": 22.14781850276173,
+      "offset_bottom_percent": 15.024843106973961,
+      "model_top_flux_over_bottom_percent": 9.64493096284702,
+      "dns_top_flux_over_bottom_percent": 1.4898177326161681,
+      "fit_top_y_over_dtau": 0.985323,
+      "zmax": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.0485362050829476,
+      "stress_percent": 22.958634434869023,
+      "offset_bottom_percent": 15.269144238209796,
+      "model_top_flux_over_bottom_percent": 11.656519415880224,
+      "dns_top_flux_over_bottom_percent": 1.0520550673120335,
+      "fit_top_y_over_dtau": 1.22151,
+      "zmax": 1.25
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.047733010879262,
+      "stress_percent": 23.324510517263796,
+      "offset_bottom_percent": 15.386745434883684,
+      "model_top_flux_over_bottom_percent": 14.274482788816256,
+      "dns_top_flux_over_bottom_percent": 0.3693883732156671,
+      "fit_top_y_over_dtau": 1.47401,
+      "zmax": 1.5
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.0505186095950392,
+      "stress_percent": 23.16495452800009,
+      "offset_bottom_percent": 15.342979453344894,
+      "model_top_flux_over_bottom_percent": 14.182061479348823,
+      "dns_top_flux_over_bottom_percent": 0.24880873813950144,
+      "fit_top_y_over_dtau": 1.5168,
+      "zmax": 99.0
+    }
+  ],
+  "F": [
+    {
+      "success": true,
+      "test_wind_percent": 1.2360141292658327,
+      "stress_percent": 19.683752957041648,
+      "offset_bottom_percent": 14.140157397193493,
+      "model_top_flux_over_bottom_percent": 2.207258971325271e-15,
+      "dns_top_flux_over_bottom_percent": 1.4898177326161681,
+      "fit_top_y_over_dtau": 0.985323,
+      "zmax": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.1266433804367268,
+      "stress_percent": 20.922283709852813,
+      "offset_bottom_percent": 14.600480290932559,
+      "model_top_flux_over_bottom_percent": 5.701828226350094e-17,
+      "dns_top_flux_over_bottom_percent": 0.24880873813950144,
+      "fit_top_y_over_dtau": 1.5168,
+      "zmax": 99.0
+    }
+  ],
+  "L": [
+    {
+      "success": true,
+      "test_wind_percent": 1.067989056770846,
+      "stress_percent": 21.233649181167966,
+      "offset_bottom_percent": 14.278702646525288,
+      "model_top_flux_over_bottom_percent": 9.544178518363994,
+      "dns_top_flux_over_bottom_percent": 1.4898177326161681,
+      "fit_top_y_over_dtau": 0.985323,
+      "lam": 0.01
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.2045853471073023,
+      "stress_percent": 15.575649271739938,
+      "offset_bottom_percent": 9.541603372353126,
+      "model_top_flux_over_bottom_percent": 8.795187272951798,
+      "dns_top_flux_over_bottom_percent": 1.4898177326161681,
+      "fit_top_y_over_dtau": 0.985323,
+      "lam": 0.1
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.6593610657238422,
+      "stress_percent": 8.904215774513684,
+      "offset_bottom_percent": 1.9778853713420719,
+      "model_top_flux_over_bottom_percent": 7.347010480541552,
+      "dns_top_flux_over_bottom_percent": 1.4898177326161681,
+      "fit_top_y_over_dtau": 0.985323,
+      "lam": 1.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.783734723585673,
+      "stress_percent": 8.595246044289121,
+      "offset_bottom_percent": 0.23063937635759027,
+      "model_top_flux_over_bottom_percent": 7.060755754981708,
+      "dns_top_flux_over_bottom_percent": 1.4898177326161681,
+      "fit_top_y_over_dtau": 0.985323,
+      "lam": 10.0
+    },
+    {
+      "success": true,
+      "test_wind_percent": 1.7992862869973565,
+      "stress_percent": 8.60755611507369,
+      "offset_bottom_percent": 0.02378293588863082,
+      "model_top_flux_over_bottom_percent": 7.039666549563648,
+      "dns_top_flux_over_bottom_percent": 1.4898177326161681,
+      "fit_top_y_over_dtau": 0.985323,
+      "lam": 100.0
+    }
+  ]
+}

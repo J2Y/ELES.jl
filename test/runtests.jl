@@ -1,6 +1,6 @@
 using Test, ELES, LinearAlgebra, Zygote
 using ELES: _Kat
-include(joinpath(@__DIR__, "..", "examples", "reference_shooting.jl"))
+include(joinpath(@__DIR__, "..", "paper_reproducibility", "chapter_2_solver", "reference_shooting.jl"))
 
 """Parameter vector making every layer interpolate `f` at its own nodes."""
 function nodal(model, f)
@@ -367,7 +367,7 @@ end
 end
 
 @testset "Paper uncertainty intervals and noise convention" begin
-    include(joinpath(@__DIR__,"..","examples","paper_reproduction.jl"))
+    include(joinpath(@__DIR__, "..", "paper_reproducibility", "chapter_2_solver", "local_uncertainty_reference.jl"))
     model=LayerModel([0.,.5,1.];kind=:constant);z=collect(range(0.,1.;length=41))
     values=[.12,.18];noise=fill(.001+.002im,length(z))
     u=PaperReproduction.local_uncertainty(model,values,z,noise;draws=2000)

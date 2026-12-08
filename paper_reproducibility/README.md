@@ -29,8 +29,11 @@ under that chapter's ignored `figures/` directory. The first DNS figure needs th
 TUS input profiles; the notebook downloads and hash-checks them if absent.
 The six input profiles and their converted CSVs are not stored in the repository.
 
-The Julia calculations and plots reproduce the saved study inputs and results,
-subject to the numerical comparisons documented in the chapter directories.
+The Julia calculations and plots reproduce the portions of the saved study
+results documented in the chapter directories. Table 1 is independently
+recomputed in Julia. The Table 7 workflow can generate new Julia surrogate
+samples and refits, while the original outcomes are also supplied for checking;
+the old NumPy random sequence is not reproduced by the Julia generator.
 The original computations used a distinct C/Python implementation; the
 historical source is preserved at the immutable
 [study snapshot](https://github.com/J2Y/ELES.jl/tree/39832c2703bf). Stored
