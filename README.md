@@ -1,5 +1,15 @@
 # ELES.jl — exact layered Ekman solver
 
+> **Manuscript reproducibility branch.** This branch contains the ELES source
+> and tests associated with the 400-layer automatic-differentiation verification,
+> together with the study's C/Python production kernel, archived results, and
+> figure-generation scripts in [paper_reproducibility](paper_reproducibility/README.md).
+> W/F production runs used the separate C kernel, not ELES.jl; the bundle README
+> documents the code provenance, data sources, validation, and limitations.
+> The historical run did not record the source hash, so the snapshot's byte
+> identity at that time is not established, although it reproduces the saved
+> automatic-differentiation verification results.
+
 Exact solutions of the steady, horizontally homogeneous boundary-layer system
 
 ```

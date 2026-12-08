@@ -1,0 +1,5 @@
+# Preserve the checked archive bytes, including original line endings, so the
+# published SHA-256 manifest remains valid on every platform.
+paper_reproducibility/** -text
+src/ELES.jl -text
+test/runtests.jl -text

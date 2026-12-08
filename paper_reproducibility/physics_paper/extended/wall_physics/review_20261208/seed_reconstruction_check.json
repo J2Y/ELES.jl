@@ -1,0 +1,58 @@
+{
+  "proposed_base_seed": 20261207,
+  "workers": 16,
+  "comparison": "first accepted coefficient vector from each worker; 625 cases per saved worker",
+  "qualification": "consistent with the proposed seed; neither recorded original metadata nor an all-case reproduction",
+  "modes": {
+    "W": {
+      "saved_count": 10000,
+      "workers_compared": 16,
+      "per_worker_max_abs_difference": [
+        1.0453686527522876e-12,
+        1.5656551576037625e-12,
+        1.4854090180094204e-12,
+        1.8530038614628097e-12,
+        3.990939523301762e-12,
+        1.8256993139509348e-12,
+        1.810724747225434e-12,
+        3.991957372301291e-12,
+        2.1898351187932263e-12,
+        1.9333284972944398e-12,
+        1.8911851251690592e-12,
+        3.1329799865531527e-12,
+        3.364211687006957e-12,
+        1.867561660873207e-12,
+        4.3644324265734724e-12,
+        2.859802672450229e-12
+      ],
+      "overall_max_abs_difference": 4.3644324265734724e-12,
+      "all_match_at_1e-9": true,
+      "saved_sha256": "c76bec7a9fc92eced6232a72f8416bc39984932bff7eba54a179a5dde8ccd79e"
+    },
+    "F": {
+      "saved_count": 10000,
+      "workers_compared": 16,
+      "per_worker_max_abs_difference": [
+        4.135910364189144e-11,
+        1.2034827301388162e-10,
+        4.8882023429008825e-11,
+        3.749418830967244e-11,
+        9.412054469137843e-11,
+        6.967423860082533e-11,
+        8.930454292732648e-11,
+        3.4299566659123926e-11,
+        4.985778803701102e-11,
+        5.4722837372622735e-11,
+        6.067289726185976e-11,
+        3.172670459683502e-11,
+        4.3549511219431736e-11,
+        2.6374825934372126e-11,
+        5.1364934874897905e-11,
+        8.317441180238916e-11
+      ],
+      "overall_max_abs_difference": 1.2034827301388162e-10,
+      "all_match_at_1e-9": true,
+      "saved_sha256": "96ea88a94a26c69edba98373f7344726ef0dde1872bbea352ec9167302d619e2"
+    }
+  }
+}

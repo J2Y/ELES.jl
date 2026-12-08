@@ -1,0 +1,28 @@
+{
+  "source": "Manuscript_AML.tex",
+  "author_list_source": "Manuscript_JJ.docx",
+  "output": "Manuscript_AML_v2.tex",
+  "originals_unchanged": true,
+  "examples": 5,
+  "missing_references": [],
+  "duplicate_labels": [],
+  "missing_citations": [],
+  "engineering_workflows": [
+    "DNS-informed real-scalar reconstruction, six profiles",
+    "velocity-only inference, train/validation/test split"
+  ],
+  "numerical_evidence": [
+    "results_v2/validation_v2.json",
+    "results_v2/degree_layer_sweep_v2.json",
+    "results_v2/physics_diagnostics_v2.json",
+    "results_v2/reynolds_sweep_v2.json",
+    "results_v2/workflow_comparison_v2.json",
+    "results_v2/dns_initialized_inversion_v2.json"
+  ],
+  "section6_structure": [
+    "reference problem",
+    "accuracy versus complexity",
+    "wind accuracy versus momentum transport",
+    "Reynolds-number dependence"
+  ]
+}

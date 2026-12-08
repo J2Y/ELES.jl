@@ -1,0 +1,38 @@
+[
+  {
+    "case": "Ek10re08k_rev1",
+    "Re": 8000,
+    "wind_rms_from_DNS_stress_gradient_percent_G": 0.14727255101295278,
+    "relative_momentum_residual_percent": 0.5831091170008729
+  },
+  {
+    "case": "Ek10re08kw_rev1",
+    "Re": 8000,
+    "wind_rms_from_DNS_stress_gradient_percent_G": 0.1486933196311191,
+    "relative_momentum_residual_percent": 0.5867246211471575
+  },
+  {
+    "case": "Ek10re13k",
+    "Re": 13000,
+    "wind_rms_from_DNS_stress_gradient_percent_G": 0.2145208876905755,
+    "relative_momentum_residual_percent": 0.994110236197401
+  },
+  {
+    "case": "Ek10re18k",
+    "Re": 18000,
+    "wind_rms_from_DNS_stress_gradient_percent_G": 0.22933575578661872,
+    "relative_momentum_residual_percent": 1.0998645835071865
+  },
+  {
+    "case": "Ek10re30k",
+    "Re": 30000,
+    "wind_rms_from_DNS_stress_gradient_percent_G": 0.14633922435754657,
+    "relative_momentum_residual_percent": 0.7663053506952386
+  },
+  {
+    "case": "Ek10re65k",
+    "Re": 65000,
+    "wind_rms_from_DNS_stress_gradient_percent_G": 0.12368575590350028,
+    "relative_momentum_residual_percent": 0.6726932198004939
+  }
+]

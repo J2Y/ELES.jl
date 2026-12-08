@@ -1,0 +1,44 @@
+[
+  {
+    "case": "Ek10re08k_rev1",
+    "Re": 8000,
+    "utau_over_G": 0.06501,
+    "orthogonal_stress_residual_percent": 17.879048413175358,
+    "shear_split_identity_max_error": 2.4158453015843406e-13
+  },
+  {
+    "case": "Ek10re08kw_rev1",
+    "Re": 8000,
+    "utau_over_G": 0.065001,
+    "orthogonal_stress_residual_percent": 17.71209177404681,
+    "shear_split_identity_max_error": 1.9451107391432743e-13
+  },
+  {
+    "case": "Ek10re13k",
+    "Re": 13000,
+    "utau_over_G": 0.061358,
+    "orthogonal_stress_residual_percent": 15.191132997518316,
+    "shear_split_identity_max_error": 3.659295089164516e-13
+  },
+  {
+    "case": "Ek10re18k",
+    "Re": 18000,
+    "utau_over_G": 0.059176,
+    "orthogonal_stress_residual_percent": 12.125501932543047,
+    "shear_split_identity_max_error": 3.0375701953744283e-13
+  },
+  {
+    "case": "Ek10re30k",
+    "Re": 30000,
+    "utau_over_G": 0.05606,
+    "orthogonal_stress_residual_percent": 9.342621238215324,
+    "shear_split_identity_max_error": 1.163513729807164e-13
+  },
+  {
+    "case": "Ek10re65k",
+    "Re": 65000,
+    "utau_over_G": 0.052115,
+    "orthogonal_stress_residual_percent": 8.327665273093926,
+    "shear_split_identity_max_error": 5.995204332975845e-14
+  }
+]

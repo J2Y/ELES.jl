@@ -1,0 +1,198 @@
+{
+  "case": "Ek10re13k",
+  "D1": [
+    {
+      "success": true,
+      "values": [
+        9.684654480026592e-05,
+        0.00021994408208275915,
+        0.0006090754719013635,
+        0.0009750731291472782,
+        0.0009511786601198864,
+        0.0016786495421698827,
+        0.006163934642404148
+      ],
+      "test_wind_percent": 0.8290654617635335,
+      "valid_wind_percent": 0.8287516095399602,
+      "stress_percent": 16.51659539454111,
+      "stress_vertical_percent": 26.002733831810147,
+      "centered_vertical_percent": 3.887881353150497,
+      "offset_bottom_percent": 10.63556774988274,
+      "offset_top_over_bottom_flux_percent": 8.85594366527048,
+      "tail": 2.4316559575893023e-34,
+      "n_train": 56,
+      "n_heights": 114,
+      "experiment": "wind only"
+    },
+    {
+      "success": true,
+      "values": [
+        0.0001089300521297442,
+        0.00024420619377033144,
+        0.0006938254372275112,
+        0.0012107004380604383,
+        0.0010967790124371834,
+        0.0011435489835145802,
+        0.003771307041455596
+      ],
+      "test_wind_percent": 1.168438004491995,
+      "valid_wind_percent": 1.1682509643333367,
+      "stress_percent": 8.136116006245516,
+      "stress_vertical_percent": 16.1933725148223,
+      "centered_vertical_percent": 6.761214395643145,
+      "offset_bottom_percent": 2.0910887629221575,
+      "offset_top_over_bottom_flux_percent": 5.705739446921174,
+      "tail": 2.2406081082133594e-36,
+      "n_train": 56,
+      "n_heights": 114,
+      "experiment": "wind + stress at lowest",
+      "stress_height_y_over_dtau": 0.020255
+    },
+    {
+      "success": true,
+      "values": [
+        0.00011180057897279387,
+        0.0002306525092878822,
+        0.0006988028980748352,
+        0.001248916120631203,
+        0.0009425443266472477,
+        0.0011760909419784866,
+        0.004552651041763633
+      ],
+      "test_wind_percent": 1.1597300501546437,
+      "valid_wind_percent": 1.15967955993132,
+      "stress_percent": 8.852378019649198,
+      "stress_vertical_percent": 17.623136529865484,
+      "centered_vertical_percent": 6.004697723521069,
+      "offset_bottom_percent": 2.6486388930457716,
+      "offset_top_over_bottom_flux_percent": 6.2536449375242045,
+      "tail": 2.6655305684286727e-33,
+      "n_train": 56,
+      "n_heights": 114,
+      "experiment": "wind + stress at y/dtau=0.1",
+      "stress_height_y_over_dtau": 0.098256
+    },
+    {
+      "success": true,
+      "values": [
+        0.00011905394346156064,
+        0.0002564442817070583,
+        0.0009131566694548641,
+        0.0008206364813771615,
+        0.004103821274974661,
+        0.0002196942393030441,
+        7.692307692307712e-05
+      ],
+      "test_wind_percent": 2.4577720777618417,
+      "valid_wind_percent": 2.4598056927577483,
+      "stress_percent": 18.472469915831937,
+      "stress_vertical_percent": 24.74453450963158,
+      "centered_vertical_percent": 18.707448673588974,
+      "offset_bottom_percent": 9.032345195209086,
+      "offset_top_over_bottom_flux_percent": 1.7202014477005017,
+      "tail": 7.840675558443082e-22,
+      "n_train": 56,
+      "n_heights": 114,
+      "experiment": "wind + stress at y/dtau=0.5",
+      "stress_height_y_over_dtau": 0.506484
+    }
+  ],
+  "D2": [
+    {
+      "success": true,
+      "values": [
+        7.692307692307712e-05,
+        0.0001063286507828725,
+        0.0003133462207393131,
+        0.0008616171972972711,
+        0.0008719564147194761,
+        0.0013828791883867234,
+        0.006388202381826262
+      ],
+      "test_wind_percent": 0.882781797128835,
+      "valid_wind_percent": 0.8824436771499199,
+      "stress_percent": 16.70619015659365,
+      "stress_vertical_percent": 26.21026718901328,
+      "centered_vertical_percent": 5.439971573880365,
+      "offset_bottom_percent": 11.165110391715762,
+      "offset_top_over_bottom_flux_percent": 8.344776118805674,
+      "tail": 8.193447964434407e-36,
+      "n_train": 60,
+      "n_heights": 122,
+      "zmin": 0.01,
+      "lowest_y_over_dtau": 0.0108303
+    },
+    {
+      "success": true,
+      "values": [
+        9.684653973931792e-05,
+        0.00021994408886663196,
+        0.0006090754510958358,
+        0.0009750731400244472,
+        0.0009511786343216552,
+        0.001678649671286127,
+        0.0061639351246618795
+      ],
+      "test_wind_percent": 0.8290654624011718,
+      "valid_wind_percent": 0.8287516098560134,
+      "stress_percent": 16.51659622091637,
+      "stress_vertical_percent": 26.002735346020163,
+      "centered_vertical_percent": 3.88788192103157,
+      "offset_bottom_percent": 10.635568201698133,
+      "offset_top_over_bottom_flux_percent": 8.855944476973812,
+      "tail": 2.4316560518358252e-34,
+      "n_train": 56,
+      "n_heights": 114,
+      "zmin": 0.02,
+      "lowest_y_over_dtau": 0.020255
+    },
+    {
+      "success": true,
+      "values": [
+        0.00036316710585248163,
+        0.000709355979285513,
+        0.0010080757657619738,
+        0.0012118953339214195,
+        0.0017106137282830237,
+        0.0029423389586769972,
+        0.00543786468644344
+      ],
+      "test_wind_percent": 0.45340487901596016,
+      "valid_wind_percent": 0.4437253805065388,
+      "stress_percent": 24.303938099183846,
+      "stress_vertical_percent": 37.8908694356412,
+      "centered_vertical_percent": 5.682944958795071,
+      "offset_bottom_percent": 12.641143388830068,
+      "offset_top_over_bottom_flux_percent": 14.977213010321789,
+      "tail": 2.7898684995938846e-39,
+      "n_train": 47,
+      "n_heights": 96,
+      "zmin": 0.05,
+      "lowest_y_over_dtau": 0.0519004
+    },
+    {
+      "success": true,
+      "values": [
+        0.0009123045879892128,
+        0.0009927487385899066,
+        0.0011670677083209578,
+        0.0014037692013248776,
+        0.0020375533143915697,
+        0.0031351197441800704,
+        0.005814043896165603
+      ],
+      "test_wind_percent": 0.4561433445022068,
+      "valid_wind_percent": 0.44416758686596824,
+      "stress_percent": 30.16830284586891,
+      "stress_vertical_percent": 43.004979715016695,
+      "centered_vertical_percent": 5.458291785288756,
+      "offset_bottom_percent": 14.812550905727266,
+      "offset_top_over_bottom_flux_percent": 17.5592223930656,
+      "tail": 1.079865968376642e-40,
+      "n_train": 38,
+      "n_heights": 79,
+      "zmin": 0.1,
+      "lowest_y_over_dtau": 0.10193
+    }
+  ]
+}

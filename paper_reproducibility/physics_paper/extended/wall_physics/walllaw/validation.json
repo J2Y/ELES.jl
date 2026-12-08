@@ -1,0 +1,47 @@
+{
+  "parameters": {
+    "kappa": 0.4,
+    "Aplus": 17.406894230421,
+    "nu_m2_s": 1.5e-05,
+    "Kref_m2_s": 5.0,
+    "geostrophic_speed_m_s": 10.0,
+    "delta_m": 316.22776601683796,
+    "graded_layers": 1600
+  },
+  "reference": {
+    "amplitude": 5.705323627365905,
+    "ustar_m_s": 0.2255227181356253,
+    "wall_flux": [
+      0.31782755573642835,
+      0.04957064209214489
+    ],
+    "constant_stress_asymptotic_B": 5.199999999999994
+  },
+  "height_checks": {
+    "100.0": {
+      "uplus_parallel_ekman": 16.771865230661042,
+      "apparent_B_ekman": 5.258939765690814,
+      "uplus_constant_stress": 16.772339561375894,
+      "apparent_B_constant_stress": 5.259414096405665,
+      "flux_relative_difference_from_wall": 9.11134127369514e-05,
+      "eddy_viscosity_over_nu": 39.7433019952766
+    },
+    "1000.0": {
+      "uplus_parallel_ekman": 22.475363299316783,
+      "apparent_B_ekman": 5.205975101861441,
+      "uplus_constant_stress": 22.475630397951804,
+      "apparent_B_constant_stress": 5.206242200496462,
+      "flux_relative_difference_from_wall": 0.0007325763278550894,
+      "eddy_viscosity_over_nu": 399.882232610379
+    },
+    "100000.0": {
+      "uplus_parallel_ekman": 34.005144376724424,
+      "apparent_B_ekman": 5.222830714298855,
+      "uplus_constant_stress": 33.982376161644325,
+      "apparent_B_constant_stress": 5.200062499218756,
+      "flux_relative_difference_from_wall": 0.04145983829061157,
+      "eddy_viscosity_over_nu": 38839.32528991761
+    }
+  },
+  "note": "Theoretical viscous and logarithmic asymptotes and a constant-stress integral are modelling references, not DNS or independent validation. The target B=5.2 is prescribed."
+}

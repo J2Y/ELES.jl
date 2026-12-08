@@ -1,0 +1,29 @@
+{
+  "originals_unchanged": true,
+  "public_DNS_files": 6,
+  "new_examples": [
+    4,
+    5
+  ],
+  "train_validation_test_sizes": {
+    "train": 33,
+    "validation": 17,
+    "test": 16
+  },
+  "independent_DOP853_max_error": 1.9438060130757796e-12,
+  "unchanged_Julia_ELES_max_error": 2.7894008272968645e-16,
+  "projected_gradient_inf": 3.6547674220344106e-08,
+  "PDF_pages": 14,
+  "PDF_overfull_boxes": 0,
+  "PDF_missing_characters": 0,
+  "PDF_layout_note": "14-page preprint; target journal/production pagination not assigned",
+  "input_instructions": "JJ.md",
+  "output_TeX": "Manuscript_AML_v2.tex",
+  "output_PDF": "Manuscript_AML_v2.pdf",
+  "output_sha256": {
+    "Manuscript_AML_v2.tex": "ffbf8d37356fa88e6d20b89170854c9f4b398cb0cdd950addf536d88da9faf21",
+    "Manuscript_AML_v2.pdf": "4338a8bd9f9cf89ec39589fa221d3c5ecaecb6bf5be8da5f86fc4a3f78a88c6d",
+    "references_v2.bib": "c951d9fe9a999a8de7cb1e0484c5b6e715542330c49ead4ba57723058a1631e1"
+  },
+  "reproduction_instructions": "BUILD_v2.txt"
+}

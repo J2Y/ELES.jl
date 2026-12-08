@@ -206,12 +206,29 @@ end
                             reference_arbitrary(K, 1im*f, -1im, 0im, z; steps = 80000)))
     @test fine_gap < coarse_gap/50
     @test fine_gap < 1e-6
-    # A uniform partition leaves the double root too close. The series tail,
-    # which is what a user is told to check, flags it.
+    # A uniform partition leaves the double root at radius 1.003: the series
+    # converges in principle but not at order 160. The truncation check refuses
+    # it up front instead of returning an answer that is wrong by ~1e-1.
     uniform = collect(range(z0, ztop; length = 17))
-    bad = solve_poly_layers(uniform, build(uniform), 1im*f, -1im, 0im)
-    @test series_tail(bad) > 1e-6
-    @test maximum(abs.(field(bad, z) .- reference)) > 1e-3
+    @test_throws ArgumentError solve_poly_layers(uniform, build(uniform), 1im*f, -1im, 0im)
+    # Affine layers are checked too: an end-value contrast of 100 within one
+    # layer has radius 1.02 and would err by ~1e-3 at order 160.
+    steep = LayerModel([0., 1.]; kind = :linear)
+    @test_throws ArgumentError solve_layered(steep, [0.01, 1.0], 1im, -1im, 0im)
+    @test ELES._min_radius(160) ≈ 1e-12^(-1/160)
+    # Thick layers: the solution grows like exp(s), s = h*sqrt(|gamma|/min K).
+    # s = 30 (thickness 60, K = 1) is still accurate; s = 100 is refused.
+    exact(H, zz) = (m = sqrt(1im); -1im*sinh(m*(H-zz))/sinh(m*H))
+    zz = collect(range(0, 60; length = 41))
+    thick = solve_poly_layers([0., 60.], [[1.0]], 1im, -1im, 0im)
+    @test maximum(abs.(field(thick, zz) .- exact.(60, zz))) < 1e-11
+    @test_throws ArgumentError solve_poly_layers([0., 200.], [[1.0]], 1im, -1im, 0im)
+    # The limit scales with the order: s = 20 is refused at order 40 (error ~3e-3),
+    # s = 7 (thickness 14) is accepted there and accurate.
+    @test_throws ArgumentError solve_poly_layers([0., 40.], [[1.0]], 1im, -1im, 0im; order = 40)
+    z14 = collect(range(0, 14; length = 15))
+    @test maximum(abs.(field(solve_poly_layers([0., 14.], [[1.0]], 1im, -1im, 0im; order = 40), z14) .-
+                       exact.(14, z14))) < 1e-10
     # Coefficients that put a root inside a layer are rejected.
     @test_throws ArgumentError solve_poly_layers([0., 1.], [[-.1, 1., 0., 0.]],
                                                  1im, -1im, 0im)
@@ -310,22 +327,22 @@ end
 @testset "Sparse high-degree Taylor diagnostics" begin
     # The old last-two-coefficient diagnostic was 2.66e-18, although this
     # admissible positive profile has a 6.47e-4 one-layer truncation error.
+    # The one-layer version has radius 1.0066, so the truncation check now
+    # refuses it before it can return that error.
     c=zeros(17);c[1]=1.;c[end]=.9
     z=collect(range(0.,1.;length=81));K(z)=1+.9*(2z-1)^16
-    coarse=solve_poly_layers([0.,1.],[c],1im,-1im,0im)
+    @test_throws ArgumentError solve_poly_layers([0.,1.],[c],1im,-1im,0im)
     reference=reference_arbitrary(K,1im,-1im,0im,z)
-    @test maximum(abs.(field(coarse,z).-reference))>1e-4
-    @test series_tail(coarse)>1e-4
     edges=collect(range(0.,1.;length=9))
     coeffs=[[(i==0 ? 1. : 0.)+.9*binomial(16,i)*(edges[k]+edges[k+1]-1)^(16-i)*
               (edges[k+1]-edges[k])^i for i in 0:16] for k in 1:8]
     fine=solve_poly_layers(edges,coeffs,1im,-1im,0im)
     @test maximum(abs.(field(fine,z).-reference))<1e-11
     @test series_tail(fine)<1e-10
-    # Coefficients beyond the retained order must not disappear from diagnosis.
+    # Coefficients beyond the retained order put a zero at |x| = 10^(1/169),
+    # which the truncation check refuses at the default order.
     long=zeros(170);long[1]=1;long[end]=.1
-    limited=solve_poly_layers([0.,1.],[long],1im,-1im,0im)
-    @test series_tail(limited)>0.1
+    @test_throws ArgumentError solve_poly_layers([0.,1.],[long],1im,-1im,0im)
 end
 
 @testset "Inverse line search rejects inadmissible trials" begin
@@ -337,8 +354,10 @@ end
     @test isfinite(fit.loss)
     @test all(isfinite,fit.prediction)
     @test fit.diagnostics.admissibility_rejections>0
-    @test fit.diagnostics.refinement_required
-    @test !fit.converged
+    # Trials the order-160 series cannot resolve are rejected, so the
+    # returned solution is resolved even though the target is not representable.
+    @test !fit.diagnostics.refinement_required
+    @test fit.diagnostics.series_tail < 1e-10
     @test_throws ArgumentError fit_viscosity(model,z,observed;initial=[.49,.49,.07])
     # A representable target must still be recovered rather than rejected.
     truth=[.1,.1,.09];target=ekman_forward(model,truth,z)

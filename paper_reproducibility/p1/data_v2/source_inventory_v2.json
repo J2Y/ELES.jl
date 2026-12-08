@@ -1,0 +1,125 @@
+{
+  "access_date": "2026-10-27",
+  "instruction_source": "JJ.md",
+  "files": [
+    {
+      "filename": "Ek10re08k_rev1.dat",
+      "role": "numerical DNS input",
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/ekm/text/Ek10re08k_rev1.dat",
+      "sha256": "d0ef3d5f8bf51b064c8cb4157169d65083579e91fab80042290e227d0d9adab2",
+      "bytes": 161415
+    },
+    {
+      "filename": "Ek10re08kw_rev1.dat",
+      "role": "numerical DNS input",
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/ekm/text/Ek10re08kw_rev1.dat",
+      "sha256": "d8f0894cb45f4fdbd0864a1e20aac4fe9e45a4b01862029fb11a9fd42ad3ed0b",
+      "bytes": 219977
+    },
+    {
+      "filename": "Ek10re13k.dat",
+      "role": "numerical DNS input",
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/ekm/text/Ek10re13k.dat",
+      "sha256": "9ac2c6ef8df7cc66a285706c2d971743c96606c1a345bbdc07b15c3e4c344235",
+      "bytes": 163129
+    },
+    {
+      "filename": "Ek10re18k.dat",
+      "role": "numerical DNS input",
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/ekm/text/Ek10re18k.dat",
+      "sha256": "0701e4b3516aa8a8aa357dbfe9aee7705aefb2cc0cd372188bf45f1418071f79",
+      "bytes": 163255
+    },
+    {
+      "filename": "Ek10re30k.dat",
+      "role": "numerical DNS input",
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/ekm/text/Ek10re30k.dat",
+      "sha256": "32ead0fbae446a915792ff53c51090619b69cb6a1ee635f789dfdef5276c2e46",
+      "bytes": 254456
+    },
+    {
+      "filename": "Ek10re65k.dat",
+      "role": "numerical DNS input",
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/ekm/text/Ek10re65k.dat",
+      "sha256": "227aec582b7d3bdd3b256aa025695c83ee582b91268b7eb1f293653866712485",
+      "bytes": 498591
+    },
+    {
+      "filename": "Narasimhan2024.pdf",
+      "role": "modelling reference",
+      "url": "https://par.nsf.gov/servlets/purl/10508221",
+      "sha256": "d7fb921bb5dbf1c255ab61780db02c04ecb77af03b11dd4ade04ff2dd87a07f3",
+      "bytes": 2327296
+    },
+    {
+      "filename": "Narasimhan2024.txt",
+      "role": "derived reference text",
+      "url": "https://par.nsf.gov/servlets/purl/10508221",
+      "sha256": "c35809c0d4b36513667d241660a74838e72201f41f7c0c7b2359346c9025c8e1",
+      "bytes": 109331,
+      "derived_from": "Narasimhan2024.pdf"
+    },
+    {
+      "filename": "README_SABL2048.pdf",
+      "role": "source documentation",
+      "url": "https://turbulence.idies.jhu.edu/docs/README_SABL2048.pdf",
+      "sha256": "afe53141897419e1c6e59b32c531abce5252be75413e87cf7011fb3eb15c0b9c",
+      "bytes": 709949
+    },
+    {
+      "filename": "jhtdb_geophysical.html",
+      "role": "source documentation",
+      "url": "https://turbulence.idies.jhu.edu/datasets/geophysicalTurbulence",
+      "sha256": "5f95bd24dfe7d23ac3a125879c5d741fdc1de10b40d5f6c4e63e7671a3f4756d",
+      "bytes": 43892
+    },
+    {
+      "filename": "jhtdb_geophysical.js",
+      "role": "source documentation",
+      "url": "https://turbulence.idies.jhu.edu/_next/static/chunks/pages/datasets/geophysicalTurbulence-fd0ef1116eb5ca76.js",
+      "sha256": "908745f8d05b3b109b7238d8eb837182726b56bf1e614d60530599eb2c1ba8ee",
+      "bytes": 11053
+    },
+    {
+      "filename": "tus_ekman.html",
+      "role": "source documentation",
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/ekm/ekm.html",
+      "sha256": "ec25c5897f2979ff008d46a914e60398185b10a3cc26161560d6f6c806a4ea99",
+      "bytes": 16784
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://link.springer.com/article/10.1007/s10546-024-00859-9",
+      "use": "engineering context; author manuscript obtained from NSF PAR; no LES samples used"
+    },
+    {
+      "url": "https://www.rs.tus.ac.jp/t2lab/db/",
+      "use": "six original public DNS profile files; all used"
+    },
+    {
+      "url": "https://turbulence.idies.jhu.edu/datasets/geophysicalTurbulence",
+      "use": "SABL documentation reviewed and downloaded; no numerical SABL mean-profile file obtained or used"
+    }
+  ],
+  "attribution": {
+    "Ek10re08k_rev1.dat": [
+      "Shingai and Kawamura, 2003"
+    ],
+    "Ek10re08kw_rev1.dat": [
+      "Shingai and Kawamura, 2003"
+    ],
+    "Ek10re13k.dat": [
+      "Shingai and Kawamura, 2003, 2004"
+    ],
+    "Ek10re18k.dat": [
+      "Shingai and Kawamura, 2003, 2004"
+    ],
+    "Ek10re30k.dat": [
+      "Shingai and Kawamura, 2003, 2004"
+    ],
+    "Ek10re65k.dat": [
+      "Miyashita, Iwamoto and Kawamura, 2006"
+    ]
+  }
+}

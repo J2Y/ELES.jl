@@ -1,0 +1,18 @@
+{
+  "W": {
+    "samples": 10000,
+    "layers": 800,
+    "max_adjacent_endpoint_ratio": 1.0814604776310341,
+    "min_endpoint_viscosity": 3e-06,
+    "max_endpoint_viscosity": 1.8103614891684148,
+    "sample_sha256": "c76bec7a9fc92eced6232a72f8416bc39984932bff7eba54a179a5dde8ccd79e"
+  },
+  "F": {
+    "samples": 10000,
+    "layers": 800,
+    "max_adjacent_endpoint_ratio": 1.081451359544537,
+    "min_endpoint_viscosity": 3e-06,
+    "max_endpoint_viscosity": 1.639689214001876,
+    "sample_sha256": "96ea88a94a26c69edba98373f7344726ef0dde1872bbea352ec9167302d619e2"
+  }
+}

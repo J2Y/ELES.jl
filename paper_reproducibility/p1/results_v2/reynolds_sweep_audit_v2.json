@@ -1,0 +1,21 @@
+{
+  "cases": 6,
+  "models": 144,
+  "all_fits_converged": true,
+  "max_independent_error": 4.474059895880645e-11,
+  "max_order40_64_difference": 3.118096580984266e-12,
+  "source_sha256": {
+    "Ek10re08k_rev1.dat": "d0ef3d5f8bf51b064c8cb4157169d65083579e91fab80042290e227d0d9adab2",
+    "Ek10re08kw_rev1.dat": "d8f0894cb45f4fdbd0864a1e20aac4fe9e45a4b01862029fb11a9fd42ad3ed0b",
+    "Ek10re13k.dat": "9ac2c6ef8df7cc66a285706c2d971743c96606c1a345bbdc07b15c3e4c344235",
+    "Ek10re18k.dat": "0701e4b3516aa8a8aa357dbfe9aee7705aefb2cc0cd372188bf45f1418071f79",
+    "Ek10re30k.dat": "32ead0fbae446a915792ff53c51090619b69cb6a1ee635f789dfdef5276c2e46",
+    "Ek10re65k.dat": "227aec582b7d3bdd3b256aa025695c83ee582b91268b7eb1f293653866712485"
+  },
+  "common_height_interval": [
+    0.03,
+    0.95
+  ],
+  "common_height_samples": 100,
+  "common_height_metric_is_held_out": false
+}

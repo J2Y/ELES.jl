@@ -330,9 +330,64 @@ function solve_poly_layers(interfaces,kcoefs,gamma,Wb,Wt; order::Int=160)
     _assemble(model,[_Kat(c,0.0) for c in coefs],coefs,gamma,Wb,Wt,order)
 end
 
+const _TRUNCATION_TOL = 1e-12
+
+"""
+Smallest layer radius for which an order-`order` series has a truncation
+error near `_TRUNCATION_TOL`: the omitted terms scale like `radius^(-order)`.
+A radius barely above one converges in principle but not at finite order
+(an affine layer whose end values differ by a factor 100 errs by ~1e-3 at
+order 160), so radius > 1 alone is not enough.
+"""
+_min_radius(order) = _TRUNCATION_TOL^(-1/order)
+
+const _MAX_GROWTH = 30.0   # at order 160; the limit scales linearly with the order
+_max_growth(order) = _MAX_GROWTH*order/160
+
+"""
+Reject layers an order-`order` series cannot resolve. Two conditions:
+the nearest complex zero of K must lie at radius >= `_min_radius(order)`
+(the singular part), and, when `halves` and `gamma` are given, the growth
+parameter s = h*sqrt(|gamma|/min K) of each layer (half-width h) must not
+exceed `_max_growth(order)` = 30*order/160: the solutions grow like exp(s),
+and for larger s the entire part of the series and the cancellation between
+the two bases lose accuracy (for a constant layer at order 160, s = 30 gives
+~1e-13, s = 60 ~1e-10, s = 100 an O(1) error; at order 40, s = 30 gives O(1)
+while the limit 7.5 is safe). The linear limit holds the error near 1e-12 for
+order >= 40 only; at lower orders check `series_tail` (order 18 errs by ~5e-8
+at its limit). The paper's layers have s <= 2.
+"""
+function _check_truncation(kcoefs, order, halves=nothing, gamma=nothing)
+    rmin = _min_radius(order)
+    if halves !== nothing
+        for (k, c) in enumerate(kcoefs)
+            kmin = minimum(t -> _Kat(c, t), range(-1.0, 1.0; length=65))
+            s = halves[k]*sqrt(abs(gamma)/kmin)
+            smax = _max_growth(order)
+            s <= smax || throw(ArgumentError(
+                "layer $k: growth parameter h*sqrt(|gamma|/min K) = $(round(s; digits=2)) " *
+                "exceeds $(round(smax; digits=2)) at order $order; the solution grows like " *
+                "exp of it and the series loses accuracy. Split the layer or raise `order`."))
+        end
+    end
+    for (k, c) in enumerate(kcoefs)
+        r = layer_radius(c)
+        r >= rmin || throw(ArgumentError(
+            "layer $k: the nearest zero of K in the complex plane lies at " *
+            "|x| = $(round(r; digits=4)); an order-$order series needs " *
+            "|x| >= $(round(rmin; digits=4)) for a truncation error near " *
+            "$(_TRUNCATION_TOL). Split the layer or raise `order`."))
+    end
+    nothing
+end
+
 function _assemble(model::LayerModel,values,kcoefs,gamma,Wb,Wt,order::Int)
     order >= 4 || throw(ArgumentError("series order must be at least four"))
     n = length(model.kinds)
+    ignore_derivatives() do
+        _check_truncation([collect(float.(c)) for c in kcoefs], order,
+                          [(model.interfaces[k+1]-model.interfaces[k])/2 for k in 1:n], gamma)
+    end
     bases = map(1:n) do k
         half = (model.interfaces[k+1]-model.interfaces[k])/2
         _fundamental(kcoefs[k],gamma,half,order)
@@ -435,9 +490,10 @@ function fit_viscosity(model,z,observed; initial,lower=0.06,upper=0.50,
         values = exp.(th)
         all(x -> isfinite(x) && x > 0,values) || return false
         try
-            for k in eachindex(model.kinds)
-                _kcoef(model,values,k)
-            end
+            # Reject trials the series cannot resolve at this order, exactly
+            # as non-positive ones, so no unresolved solution is evaluated.
+            _check_truncation([_kcoef(model,values,k) for k in eachindex(model.kinds)], order,
+                              [(model.interfaces[k+1]-model.interfaces[k])/2 for k in eachindex(model.kinds)], gamma)
         catch err
             err isa ArgumentError || rethrow()
             return false

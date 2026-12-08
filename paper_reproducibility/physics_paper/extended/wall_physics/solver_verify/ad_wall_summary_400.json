@@ -1,0 +1,34 @@
+{
+  "jacobian_file": "ad_wall_jac_400.csv",
+  "checks_file": "ad_wall_check_400.csv",
+  "A": 5.705989120640316,
+  "Aplus": 17.406894230421,
+  "layers": 400,
+  "order": 40,
+  "eles_q": [
+    0.3178998578812648,
+    0.049594052321417725
+  ],
+  "C_q": [
+    0.3178998578812662,
+    0.04959405232141776
+  ],
+  "abs_eles_C_q_difference": 1.3882123939089717e-15,
+  "eles_veer": -0.04970166219651196,
+  "C_veer": -0.04970166219651353,
+  "finite_difference_error_by_step": {
+    "0.0001": {
+      "max_abs_error": 5.248466938834184e-11,
+      "max_relative_error": 5.745945510154707e-09
+    },
+    "1e-05": {
+      "max_abs_error": 5.042362707929904e-11,
+      "max_relative_error": 1.9527953912852433e-08
+    },
+    "1e-06": {
+      "max_abs_error": 4.458367286463982e-10,
+      "max_relative_error": 6.53001251461269e-08
+    }
+  },
+  "note": "Each step compares 3 outputs x 7 parameters at a fixed 400-layer mesh. Forward C and ELES solve the same piecewise-linear viscosity; continuous-K discretization error is assessed separately."
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+p1/data_v2/source/*.dat
+p1/data_v2/Ek10*.csv
+p1/figures_v2/
+ad_output/

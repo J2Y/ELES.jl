@@ -1,0 +1,81 @@
+{
+  "experiment": "diagnostic damped profile; imposed friction velocity in damping is illustrative and not self-consistent",
+  "dimensionless_k_wall": 3e-06,
+  "delta_m": 316.22776601683796,
+  "x_v": 2.7522716378887085e-06,
+  "grid_shift": 1e-06,
+  "dop853_q0_real": 0.14920226930579017,
+  "dop853_q0_imag": 0.022955634841211065,
+  "dop853_self_difference": 1.6884728908209834e-13,
+  "dop853_nfev": 2882,
+  "dop853_nfev_tight": 3392,
+  "dop853_seconds": 0.02623679200000001,
+  "results": [
+    {
+      "layers": 96,
+      "max_relative_delta_k": 0.48403875814601827,
+      "q0_real": 0.14923431466069828,
+      "q0_imag": 0.02298309496703297,
+      "q0_abs_error": 4.220146065412499e-05,
+      "q0_rel_error": 0.00027955787147050757,
+      "max_w_abs_error": 0.00030135942777336427,
+      "max_q_abs_error": 6.216406469123433e-05,
+      "wall_ms": 0.6527080000000018
+    },
+    {
+      "layers": 192,
+      "max_relative_delta_k": 0.29325242294337717,
+      "q0_real": 0.1492103272815642,
+      "q0_imag": 0.02296251249755315,
+      "q0_abs_error": 1.0594013891558972e-05,
+      "q0_rel_error": 7.017861296617771e-05,
+      "max_w_abs_error": 7.551875796823881e-05,
+      "max_q_abs_error": 1.5537883893255948e-05,
+      "wall_ms": 0.7602090000000117
+    },
+    {
+      "layers": 384,
+      "max_relative_delta_k": 0.1628547023971185,
+      "q0_real": 0.1492042867278981,
+      "q0_imag": 0.022957355046306877,
+      "q0_abs_error": 2.6512445253507425e-06,
+      "q0_rel_error": 1.7562810973047287e-05,
+      "max_w_abs_error": 1.8884202879007872e-05,
+      "max_q_abs_error": 3.8842197952372395e-06,
+      "wall_ms": 1.0604590000000136
+    },
+    {
+      "layers": 768,
+      "max_relative_delta_k": 0.08602671016571417,
+      "q0_real": 0.14920277384471325,
+      "q0_imag": 0.022956064942013455,
+      "q0_abs_error": 6.629828241548446e-07,
+      "q0_rel_error": 4.39184009912031e-06,
+      "max_w_abs_error": 4.720336788284548e-06,
+      "max_q_abs_error": 9.710346779419112e-07,
+      "wall_ms": 1.6998750000000173
+    },
+    {
+      "layers": 1536,
+      "max_relative_delta_k": 0.0442399629960564,
+      "q0_real": 0.1492023954521459,
+      "q0_imag": 0.02295574236954303,
+      "q0_abs_error": 1.657565842945892e-07,
+      "q0_rel_error": 1.0980320863156604e-06,
+      "max_w_abs_error": 1.1803904817822847e-06,
+      "max_q_abs_error": 2.427594071518357e-07,
+      "wall_ms": 2.9710000000000014
+    },
+    {
+      "layers": 3072,
+      "max_relative_delta_k": 0.02243686159182628,
+      "q0_real": 0.1492023008432644,
+      "q0_imag": 0.02295566172352441,
+      "q0_abs_error": 4.14399692612444e-08,
+      "q0_rel_error": 2.7451347467387674e-07,
+      "max_w_abs_error": 2.950911989461839e-07,
+      "max_q_abs_error": 6.068949446860537e-08,
+      "wall_ms": 5.639832999999983
+    }
+  ]
+}
